@@ -7,7 +7,8 @@ import {
   Users, 
   Building2, 
   Gavel, 
-  ShieldAlert 
+  ShieldAlert,
+  Heart
 } from "lucide-react";
 
 const Servicios = () => {
